@@ -7,7 +7,8 @@ const categoriasRoutes = require('./routes/categorias');
 const Categoria = require('./models/categoria');
 
 const PORT = process.env.PORT || 3000;
-const MONGO_URL = process.env.MONGO_URL || 'mongodb://localhost:27017/controlgastos';
+const MONGO_URL = process.env.MONGO_URL || process.env.MONGO_URI || 'mongodb://localhost:27017/controlgastos';
+
 
 const app = express();
 app.use(cors());
